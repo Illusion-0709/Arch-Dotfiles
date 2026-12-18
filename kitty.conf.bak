@@ -1,0 +1,7 @@
+font_family Iosevka Font
+font_size 11
+
+# BEGIN_KITTY_THEME
+# Rosé Pine
+include current-theme.conf
+# END_KITTY_THEME

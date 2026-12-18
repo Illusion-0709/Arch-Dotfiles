@@ -1,0 +1,13 @@
+@define-color center-bg                 rgba(30, 30, 46, 0.92);
+@define-color notification-bg           rgba(49, 50, 68, 0.96);
+@define-color center-notification-bg    #313244;
+
+@define-color background                rgba(30, 30, 46, 0.96);
+@define-color background-alt            #45475a;
+
+@define-color text                      #cdd6f4;
+@define-color text-alt                  #a6adc8;
+
+@define-color selected                  alpha(#ebbcba, 0.30);
+@define-color hover                     alpha(#9ccfd8, 0.18);
+@define-color urgent                    #eb6f92;

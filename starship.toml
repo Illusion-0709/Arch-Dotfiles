@@ -1,0 +1,23 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
+add_newline = false
+
+format = "$os$directory $character"
+
+[os]
+disabled = false
+format = "[$symbol](bold #89b4fa) "
+
+[os.symbols]
+Arch = ""
+
+[directory]
+format = "[$home_symbol$path](bold #b4befe)"
+home_symbol = " ~"
+truncation_length = 0
+truncate_to_repo = false
+
+[character]
+success_symbol = "[❮](bold #cba6f7)"
+error_symbol = "[❯❮](bold #f38ba8)"
+vimcmd_symbol = "[❯](bold #cba6f7)"

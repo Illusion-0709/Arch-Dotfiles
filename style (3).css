@@ -1,0 +1,320 @@
+@import "colors.css";
+
+/* ============================================================
+ * Global
+ * ============================================================ */
+
+* {
+    background-color: transparent;
+    color: @foreground;
+
+    border: none;
+    border-radius: 999px;
+    margin-top: 1px;
+    min-height: 0;
+
+    font-family: "Iosevka Nerd Font", "Jetbrains Mono Nerd Font";
+    font-size: 15px;
+    font-weight: 500
+}
+
+
+/* ============================================================
+ * Waybar
+ * ============================================================ */
+
+window#waybar {
+    margin: 0;
+    padding: 0;
+
+    background: transparent;
+}
+
+
+/* ============================================================
+ * Module containers
+ * ============================================================ */
+
+/*.modules-left {
+    margin-left: 8px;
+
+    padding: 0 4px;
+
+    background-color: alpha(@background, 0.94);
+
+    font-size: 12px;
+}*/
+
+.modules-center {
+    padding-left: 10px;
+    padding-right: 10px;
+
+    background-color: alpha(@background, 0.96);
+
+    font-size: 12px;
+}
+
+.modules-right {
+    margin-right: 8px;
+
+    padding: 0 4px;
+
+    background-color: alpha(@background, 0.96);
+
+    font-size: 14px;
+}
+
+
+/* ============================================================
+ * Workspaces
+ * ============================================================ */
+#workspaces{
+    
+    margin-left: 3px;
+    padding: 2px 7px;
+
+    background-color: alpha(@background, 0.94);
+    margin-right: 8px;
+    border-radius: 999px;
+}
+
+#workspaces button {
+
+    padding: 2px 6px;
+    margin: 0 1.5px;
+    min-width: 9px;
+
+    color: @muted;
+
+    opacity: 0.75;
+
+    font-size: 8px;
+}
+
+#workspaces button:hover {
+    color: @rose;
+}
+
+#workspaces button.active {
+    all: initial;
+
+    padding: 2px 6px;
+    margin: 0 1.5px;
+
+    min-width: 5px;
+
+    color: @rose;
+
+    opacity: 1;
+
+    font-size: 8px;
+}
+
+#workspaces button.empty {
+    color: @surface-alt;
+
+    opacity: 0.35;
+
+    font-size: 8px;
+}
+
+
+/* ============================================================
+ * Left-side modules
+ * ============================================================ */
+
+#custom-tab {
+    margin-left: 10px;
+    padding-right: 6px;
+
+    background-color: alpha(@background, 0.94);
+    margin-right: 8px;
+    border-radius: 999px;
+    
+    color: @rose-bright;
+    font-size: 15px;
+}
+
+#custom-spotify {
+    margin-left: 10px;
+    margin-right: 10px;
+
+    color: @foam;
+
+    font-size: 12px;
+    
+    padding: 2px 7px;
+
+    background-color: alpha(@background, 0.94);
+    border-radius: 999px;
+}
+
+#custom-spotify.hidden {
+    margin: 0;
+    padding: 0;
+
+    min-width: 0;
+}
+
+#custom-cava {
+    margin-left: 4px;
+    margin-right: 10px;
+
+    color: @iris;
+
+    font-family: "CaskaydiaCove Nerd Font";
+    font-size: 11px;
+    
+    padding: 2px 7px;
+
+    background-color: alpha(@background, 0.94);
+    border-radius: 999px;
+}
+
+
+/* ============================================================
+ * Clock
+ * ============================================================ */
+
+#clock {
+    margin-left: 8px;
+
+    padding-left: 10px;
+    padding-right: 10px;
+
+    color: @rose;
+
+    font-size: 12px;
+}
+
+
+/* ============================================================
+ * Right-side modules
+ * ============================================================ */
+
+#tray {
+    margin-right: 25px;
+}
+
+#custom-expand-icon {
+    margin-right: 18px;
+
+    padding-left: 10px;
+
+    color: @iris;
+}
+
+#bluetooth {
+    margin-right: 18px;
+
+    color: @foam;
+
+    font-size: 15px;
+}
+
+#network {
+    margin-right: 13px;
+
+    color: @blue;
+
+    font-size: 14px;
+}
+
+#pulseaudio {
+    min-width: 12px;
+
+    margin: 0 7.5px;
+
+    color: @iris;
+
+    font-size: 15px;
+}
+
+#battery {
+    min-width: 12px;
+
+    margin: 0 7.5px;
+
+    color: @green;
+
+    font-size: 12px;
+}
+
+
+/* ============================================================
+ * Battery states
+ * ============================================================ */
+
+#battery.warning {
+    color: @gold;
+}
+
+#battery.critical {
+    color: @red;
+}
+
+
+/* ============================================================
+ * Tooltips
+ * ============================================================ */
+
+tooltip {
+    padding: 6px 9px;
+
+    background-color: alpha(@background, 0.96);
+
+    border: 1px solid @surface-alt;
+    border-radius: 8px;
+
+    color: @foreground;
+}
+
+
+/* ============================================================
+ * Calendar
+ * ============================================================ */
+
+tooltip calendar {
+    color: @foreground;
+}
+
+tooltip calendar .today {
+    background-color: @rose-bright;
+
+    color: @background;
+
+    border-radius: 6px;
+
+    padding: 2px 4px;
+}
+
+
+/* ============================================================
+ * Generic states
+ * ============================================================ */
+
+.hidden {
+    opacity: 0;
+}
+
+#custom-screenrecording-indicator,
+#custom-idle-indicator,
+#custom-notification-silencing-indicator {
+    min-width: 12px;
+
+    margin-left: 5px;
+    margin-right: 0;
+
+    padding-bottom: 1px;
+
+    font-size: 10px;
+}
+
+#custom-screenrecording-indicator.active {
+    color: @red;
+}
+
+#custom-idle-indicator.active,
+#custom-notification-silencing-indicator.active {
+    color: @rose-bright;
+}
